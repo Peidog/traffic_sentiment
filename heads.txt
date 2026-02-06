@@ -1,0 +1,8 @@
+blogs-clean.txt.csv:
+blog_id, publish_time, text, attitudes_count, comments_count, reports_count
+
+comments_clean.txt.csv:
+comment_id, blog_id, comments, created_at, user_name, user_followers
+
+news_clean.txt.csv:
+title, snippet, scource, reporter
